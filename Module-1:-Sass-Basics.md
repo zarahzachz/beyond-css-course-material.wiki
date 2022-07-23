@@ -8,7 +8,7 @@
 - When other Sass versions (Ruby Sass, LibSass, Node Sass) stop being updated, it can result in problems where newer functionality doesn't work
 - Node Sass was built on LibSass, which has been deprecated for a long time and is missing new features/isn't compatible with modern CSS features like `min()` and `max()`
 
-## Sass vs SCSS
+### Sass vs SCSS
 
 - _Stylistically Awesome Style Sheets_ thing is a backronym and Sass doesn't stand for anything
 - SCSS stands for _Sassy CSS_
