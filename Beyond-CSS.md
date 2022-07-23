@@ -1,0 +1,1 @@
+This is where I'm keeping my notes as I complete the [Beyond CSS course from Kevin Powell](https://www.beyondcss.dev/).
