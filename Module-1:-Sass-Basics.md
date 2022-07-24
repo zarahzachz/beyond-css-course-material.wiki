@@ -159,3 +159,29 @@ Rule of thumb:
 - Variables don't have to exist within a selector, custom props do
 - Can't locally scope variables to a selector (?)
 - If variables aren't called anywhere, they won't render in your CSS, custom props will
+
+## Sass and colors
+
+### Sass takes over some of the CSS color functions
+
+- When you use CSS functions (i.e., rgb()) in Sass, it's not using the CSS version
+- There are three global Sass functions:
+  - `hsl()`/`hsla()`
+  - `rgb()`/`rgba()`
+  - `if()`
+- `rgb()` and `hsl()` convert to hex
+- `rgba()` will be `rgb()`
+- `hsla()` will be `rgba()`
+- These conversions help in supporting older browsers
+- You can use hex values and color names in `rgb()`/`rgba()` but not `hsl()`/`hsla()`
+
+### Problems to avoid
+
+- Sass requires comma separated color syntax
+- You can't do the mix-and-match `rgb()` stuff mentioned above if you don't have an alpha (not really a problem since you'll probably use the variable/hex/color name instead of a function in this case)
+
+### Color functions and custom properties
+
+You can't use custom properties with hex values within Sass color functions. This is because custom properties are live variables the browser references and variables are compiled before the browser even sees them.
+
+The work around is to always use rgb or hsl values with your custom properties.
