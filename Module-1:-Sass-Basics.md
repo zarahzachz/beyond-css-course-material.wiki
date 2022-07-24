@@ -141,3 +141,21 @@ Rule of thumb:
 - Start with all the styling of an element itself
 - Style nested elements, avoiding nesting more than 1 level
 - Media queries at the end of parent selector, including for nested selectors
+
+## Variables
+
+### Variables and the cascade
+
+- SCSS variables work with the cascade
+- Variables can be scoped to selectors, but they're only available within the selector they're defined and nowhere else
+- Any variable that's declared inside a rule is only available there and isn't scoped to that selector like a custom property is
+- CSS properties all the redefined variable to cascade to children - in general only use global Sass variables unless you have a reason not to
+- You generally want to stick to globally defined variables and that they're affected by the cascade
+
+### Variables vs. custom properties
+
+- Custom properties cannot be used as media query breakpoints, whereas variables can
+- Variables don't exist in compiled CSS (they're pre-rendered) whereas custom properties do
+- Variables don't have to exist within a selector, custom props do
+- Can't locally scope variables to a selector (?)
+- If variables aren't called anywhere, they won't render in your CSS, custom props will
